@@ -24,27 +24,3 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
-
-@theme {
-  /* SURFACE */
-  --color-surface-page: #FAF7F2;
-  --color-surface-section-alt: #F2EAE0;
-  --color-surface-card: #FFFFFF;
-  --color-surface-footer: #2E1508;
-
-  /* BRAND */
-  --color-brand-primary: #4A2511;
-  --color-brand-primary-hover: #2E1508;
-  --color-brand-accent: #B8824D;
-  --color-brand-accent-hover: #9A6838;
-
-  /* TEXT */
-  --color-text-primary: #2E1508;
-  --color-text-muted: #6E655F;
-  --color-text-on-dark: #FFFFFF;
-  --color-text-fixed-white: #FFFFFF;
-
-  /* STATUS */
-  --color-status-success: #7C9A52;
-  --color-status-danger: #C85A48;
-}
